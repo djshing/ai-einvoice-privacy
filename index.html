@@ -3,7 +3,7 @@
 <style>body{max-width:42rem;margin:2rem auto;padding:0 1rem;font:16px/1.7 system-ui,sans-serif;color:#1c2422;background:#fff}h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:2rem}li{margin:.3rem 0}</style></head>
 <body>
 <h1>AI e-invoice 隱私權政策</h1>
-<p>生效日期：2026-12-24</p>
+<p>生效日期：2026-12-25</p>
 <p>發布者：林承勳</p>
 <p>聯絡信箱：chenghsunlin1224@gmail.com</p>
 <p>AI e-invoice 是供商家使用的電子發票開立工具。本政策說明 App 會處理哪些資料、存在哪裡、會傳給誰。</p>
@@ -11,7 +11,7 @@
 <ul>
 <li>發布者不經營伺服器，不會收到或看到您與客人的任何資料。</li>
 <li>App 沒有廣告，發布者不蒐集使用行為，也不出售資料。</li>
-<li>資料存在您的裝置；只有開立電子發票、收款與列印時，才會傳給您自己設定的服務或設備。</li>
+<li>資料存在您的裝置；只有開立電子發票、收款、列印，以及您開啟 Google 試算表備份時，才會傳給您自己設定的服務或設備。</li>
 <li>AI 拍照建商品在裝置上辨識，照片與文字不會上傳。同意使用後，Google 會收到辨識元件的診斷資訊。</li>
 </ul>
 <h2>處理的資料</h2>
@@ -19,7 +19,7 @@
 <li>商家資料：名稱、統一編號、門市資訊、ezPay 會員與商店編號及金鑰、SoftPOS API Key 與退款密碼、主管密碼（只存雜湊值，不存原始密碼）。</li>
 <li>發票資料：品項、金額、發票號碼、開立時間、作廢與折讓紀錄。</li>
 <li>買受人資料（由客人提供時才有）：手機條碼、自然人憑證條碼、悠遊卡或一卡通載具號碼、捐贈碼、統一編號與買方名稱。</li>
-<li>收銀員名稱（選用）：商家開啟收銀員功能時，自行輸入的姓名、暱稱或編號，以及各筆交易的負責人。只存在裝置，並印在商店存根聯與結班報表，不會傳給 ezPay 或 SoftPOS。</li>
+<li>收銀員名稱（選用）：商家開啟收銀員功能時，自行輸入的姓名、暱稱或編號，以及各筆交易的負責人。存在裝置，並印在商店存根聯與結班報表；開啟 Google 試算表備份時會一併寫入。不會傳給 ezPay 或 SoftPOS。</li>
 <li>付款結果：付款方式、金額、交易編號、授權碼、遮罩後的卡號、收單商店與終端機代號。App 不會取得完整卡號、有效期限或安全碼。</li>
 </ul>
 <h2>資料傳給誰</h2>
@@ -28,6 +28,7 @@
 <li>藍新簡單收 SoftPOS：選擇 SoftPOS 收款、查詢或退款時，將金額、訂單編號、您設定的 API Key，以及退款時的退款密碼，交給同一台裝置上的 SoftPOS App。</li>
 <li>印表機：將單據影像傳到您選擇的內建、藍牙或網路印表機。網路印表機使用一般的區域網路連線，沒有加密，請在可信任的網路使用。</li>
 <li>Google ML Kit（選用）：只有您同意並使用「AI 拍照建商品」後才會啟動。照片與辨識出的文字只在裝置上處理，不會傳送。Google 會以加密連線收到診斷與用量資訊，包含裝置廠牌與型號、作業系統版本、App 名稱與版本、安裝識別碼（不用於識別個人或裝置）、辨識耗時、影像格式與大小、錯誤代碼。可在該功能畫面撤回同意，重新開啟 App 後即不再啟動。</li>
+<li>Google 試算表備份（選用，預設關閉）：只有您連結 Google 帳號後才會啟動。App 以加密連線，將發票、折讓、銷售紀錄、統計、結班報表、商品與商品組，寫入您自己 Google 雲端硬碟中的試算表。內容包含商店名稱、裝置代碼、買方統一編號、捐贈碼、收銀員名稱、支付交易編號與卡號末四碼；載具號碼會遮罩，金鑰與密碼不會傳出。App 會讀取您所選帳號的電子郵件地址，只存在裝置，用來顯示與確認備份到哪個帳號。App 只能存取自己建立的試算表，看不到其他檔案。可隨時在 App 解除連結，已備份的試算表由您自行保留或刪除。發布者看不到這些資料，也不會用於廣告或訓練 AI。</li>
 </ul>
 <p>上述服務由各該業者依其隱私權政策處理資料。除此之外，App 不會將資料傳給其他人。</p>
 <h2>權限用途</h2>
@@ -35,20 +36,21 @@
 <li>相機：掃描商品條碼與載具條碼，以及拍攝菜單或價目表供 AI 辨識。影像只在裝置上辨識，App 不會儲存或上傳。</li>
 <li>NFC：啟用悠遊卡／一卡通載具時，讀取卡片序號作為載具號碼。</li>
 <li>藍牙：連接藍牙印表機。</li>
-<li>網路：與 ezPay 連線、使用網路印表機。</li>
-<li>開機後執行與前景服務：由系統排程元件使用，用來在連上網路後補傳尚未上傳的發票。</li>
+<li>網路：與 ezPay 連線、使用網路印表機，以及選用的 Google 試算表備份。</li>
+<li>開機後執行與前景服務：由系統排程元件使用，用來在連上網路後補傳尚未上傳的發票，以及執行您開啟的試算表備份。</li>
 </ul>
 <p>選擇商店圖片或要辨識的照片時使用系統的檔案選擇器，App 只會讀取您選的那一張。</p>
 <h2>保存與安全</h2>
 <ul>
 <li>資料存在 App 的私有儲存空間，其他 App 無法直接讀取；包含金鑰的設定另以 Android Keystore 加密。</li>
-<li>App 不會將資料備份到雲端，也不會隨換機轉移。</li>
+<li>除非您開啟 Google 試算表備份，App 不會將資料備份到雲端。資料也不會隨換機轉移，試算表無法用來還原 App。</li>
 <li>發票紀錄會保留到您清除 App 資料或移除 App 為止。移除前請先確認所有發票都已上傳，刪除後無法復原。</li>
 <li>示範模式只使用範例資料，結束或重新開啟 App 即清除。</li>
 </ul>
 <h2>您的權利</h2>
 <ul>
 <li>商家可在 App 內查看資料，並以清除 App 資料或移除 App 的方式全部刪除。</li>
+<li>開啟 Google 試算表備份後，移除 App 不會刪除試算表，請到 Google 雲端硬碟自行刪除。</li>
 <li>已上傳的發票資料由 ezPay 與財政部依法保存，查詢或更正請洽 ezPay。</li>
 <li>消費者若要查詢、更正或刪除個人資料，請洽開立發票的商家。發布者沒有這些資料，無法代為處理。</li>
 </ul>
@@ -57,5 +59,5 @@
 <h2>政策變更與聯絡</h2>
 <p>內容如有變更，會更新本頁與生效日期。若有疑問，請寄信至 chenghsunlin1224@gmail.com。</p>
 <h2>English summary</h2>
-<p>AI e-invoice is a tool for merchants in Taiwan to issue electronic invoices. The publisher operates no server and receives no merchant or customer data. The app contains no ads, the publisher collects no analytics, and no data is sold. Data is stored on the device and is sent only to the merchant's own ezPay account over an encrypted connection, to the SoftPOS app on the same device for payment, and to the printer selected by the merchant. Full card numbers are never received. Camera images are processed on the device and are not stored or uploaded. The optional AI feature that turns a photo of a menu into products uses Google ML Kit on the device; only after the merchant agrees does ML Kit start, and it sends Google diagnostic and usage information (such as device model, app version, a per-installation identifier and processing time) but never the photo or the recognized text. Uninstalling the app or clearing its data deletes everything stored on the device. Contact: chenghsunlin1224@gmail.com</p>
+<p>AI e-invoice is a tool for merchants in Taiwan to issue electronic invoices. The publisher operates no server and receives no merchant or customer data. The app contains no ads, the publisher collects no analytics, and no data is sold. Data is stored on the device and is sent only to the merchant's own ezPay account over an encrypted connection, to the SoftPOS app on the same device for payment, and to the printer selected by the merchant. Full card numbers are never received. Camera images are processed on the device and are not stored or uploaded. The optional AI feature that turns a photo of a menu into products uses Google ML Kit on the device; only after the merchant agrees does ML Kit start, and it sends Google diagnostic and usage information (such as device model, app version, a per-installation identifier and processing time) but never the photo or the recognized text. The optional Google Sheets backup is off by default. Only after the merchant links a Google account does the app write invoices, sales, reports and products to a spreadsheet in the merchant's own Google Drive, using the drive.file permission, which limits access to files created by the app. It includes the store name, device code, buyer tax IDs, donation codes, cashier names, payment transaction IDs and the last four card digits; carrier numbers are masked, and keys and passwords are never sent. The account email address is kept on the device only. This data is not visible to the publisher and is not used for advertising or AI training. Uninstalling the app or clearing its data deletes everything stored on the device. Contact: chenghsunlin1224@gmail.com</p>
 </body></html>
