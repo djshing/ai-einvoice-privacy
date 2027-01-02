@@ -3,7 +3,7 @@
 <style>body{max-width:42rem;margin:2rem auto;padding:0 1rem;font:16px/1.7 system-ui,sans-serif;color:#1c2422;background:#fff}h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:2rem}li{margin:.3rem 0}</style></head>
 <body>
 <h1>AI e-invoice 隱私權政策</h1>
-<p>生效日期：2026-12-29</p>
+<p>生效日期：2027-01-02</p>
 <p>發布者：林承勳</p>
 <p>聯絡信箱：chenghsunlin1224@gmail.com</p>
 <p>AI e-invoice 是供商家使用的電子發票開立工具。本政策說明 App 會處理哪些資料、存在哪裡、會傳給誰。</p>
@@ -12,7 +12,8 @@
 <li>發布者不經營伺服器，不會收到或看到您與客人的任何資料。</li>
 <li>App 沒有廣告，發布者不蒐集使用行為，也不出售資料。</li>
 <li>資料存在您的裝置；只有開立電子發票、收款、列印，以及您開啟 Google 試算表備份時，才會傳給您自己設定的服務或設備。</li>
-<li>AI 拍照建商品在裝置上辨識，照片與文字不會上傳。同意使用後，Google 會收到辨識元件的診斷資訊。</li>
+<li>AI 功能（拍照建商品、拍進貨單、Gemini Nano）都在裝置上執行，照片、文字與營業資料不會上傳。同意使用後，Google 會收到元件的診斷與用量資訊。</li>
+<li>營業分析、營業日報、菜單健檢、叫貨建議、加點提醒與「問營業資料」都由 App 在裝置上計算。除非您按下分享或複製，內容不會離開 App。</li>
 </ul>
 <h2>處理的資料</h2>
 <ul>
@@ -20,6 +21,9 @@
 <li>發票資料：品項、金額、發票號碼、開立時間、作廢與折讓紀錄。</li>
 <li>買受人資料（由客人提供時才有）：手機條碼、自然人憑證條碼、悠遊卡或一卡通載具號碼、捐贈碼、統一編號與買方名稱。</li>
 <li>收銀員名稱（選用）：商家開啟收銀員功能時，自行輸入的姓名、暱稱或編號，以及各筆交易的負責人。存在裝置，並印在商店存根聯與結班報表；開啟 Google 試算表備份時會一併寫入。不會傳給 ezPay 或 SoftPOS。</li>
+<li>商品成本（選用）：您填寫的每份成本，以及成交當時的成本，用來計算毛利。只存在裝置，不列印、不傳給 ezPay，也不寫入 Google 試算表。</li>
+<li>進貨單上的品名（選用）：使用「拍進貨單」並登記後，記住單據上的品名與單位對應到哪一項商品，以及換算數量。不儲存照片、供應商名稱與單據號碼。</li>
+<li>庫存與錢櫃紀錄（選用）：商品數量、進貨與盤點紀錄、已叫貨的數量，備用金與現金放入、取出的金額、說明及經手的收銀員，以及手動打開錢櫃的時間。只存在裝置；開啟 Google 試算表備份時，會寫入商品庫存與結班報表的現金合計。</li>
 <li>付款結果：付款方式、金額、交易編號、授權碼、遮罩後的卡號、收單商店與終端機代號。App 不會取得完整卡號、有效期限或安全碼。</li>
 </ul>
 <h2>資料傳給誰</h2>
@@ -27,23 +31,30 @@
 <li>ezPay 電子發票：依您輸入的帳號，以加密連線上傳發票、作廢與折讓，以及查詢字軌、手機條碼與捐贈碼。ezPay 會依規定將發票資料傳送至財政部電子發票整合服務平台。</li>
 <li>藍新簡單收 SoftPOS：選擇 SoftPOS 收款、查詢或退款時，將金額、訂單編號、您設定的 API Key，以及退款時的退款密碼，交給同一台裝置上的 SoftPOS App。</li>
 <li>印表機：將單據影像傳到您選擇的內建、藍牙、USB 或網路印表機。網路印表機使用一般的區域網路連線，沒有加密，請在可信任的網路使用。</li>
-<li>Google ML Kit（選用）：只有您同意並使用「AI 拍照建商品」後才會啟動。照片與辨識出的文字只在裝置上處理，不會傳送。Google 會以加密連線收到診斷與用量資訊，包含裝置廠牌與型號、作業系統版本、App 名稱與版本、安裝識別碼（不用於識別個人或裝置）、辨識耗時、影像格式與大小、錯誤代碼。可在該功能畫面撤回同意，重新開啟 App 後即不再啟動。</li>
-<li>Google 試算表備份（選用，預設關閉）：只有您連結 Google 帳號後才會啟動。App 以加密連線，將發票、折讓、銷售紀錄、統計、結班報表、商品與商品組，寫入您自己 Google 雲端硬碟中的試算表。內容包含商店名稱、裝置代碼、買方統一編號、捐贈碼、收銀員名稱、支付交易編號與卡號末四碼；載具號碼會遮罩，金鑰與密碼不會傳出。App 會讀取您所選帳號的電子郵件地址，只存在裝置，用來顯示與確認備份到哪個帳號。App 只能存取自己建立的試算表，看不到其他檔案。您使用「從試算表匯入商品」時，App 會讀取這份試算表中兩個匯入分頁的商品與商品組，並在您確認後存入裝置。可隨時在 App 解除連結，已備份的試算表由您自行保留或刪除。發布者看不到這些資料，也不會用於廣告或訓練 AI。</li>
+<li>Google ML Kit（選用）：只有您同意並使用「AI 拍照建商品」或「拍進貨單」後才會啟動。照片與辨識出的文字只在裝置上處理，不會傳送。Google 會以加密連線收到診斷與用量資訊，包含裝置廠牌與型號、作業系統版本、App 名稱與版本、安裝識別碼（不用於識別個人或裝置）、辨識耗時、影像格式與大小、錯誤代碼。可在該功能畫面撤回同意，重新開啟 App 後即不再啟動。</li>
+<li>Gemini Nano（選用，預設關閉，只有支援的手機才有）：只有商家在「更多 › Gemini Nano」同意並開啟後才會使用。模型由 Android 系統的 AICore 提供並在裝置上執行，用來校對菜單照片、建議商品分類、依營業分析與營業日報的重點建議做法、寫宣傳文字的開頭，以及協助理解點餐文字、營業問題與操作問題。交給模型的內容是菜單照片與辨識出的文字、商品名稱、商品分類名稱，不含金額與數量的營業重點，以及您按下「請 Gemini 找出商品」時的點餐文字或進貨單品名，或提出問題時的那段文字。點餐文字若含有您貼上的客人姓名，也會一併交給裝置上的模型；含電話號碼的內容不會交給模型。不包含發票、卡號、金鑰與密碼。輸入與回覆只在裝置上處理，不會傳送。Google 會以加密連線收到元件的診斷與用量資訊，項目與上述 ML Kit 相同；第一次使用時，系統可能向 Google 下載模型。可隨時在同一畫面關閉。</li>
+<li>語音輸入（選用）：在點餐、庫存、自動優惠、用一句話改價格、問營業資料或操作說明按下說話時，App 會開啟裝置上的語音輸入服務，多數裝置是 Google。錄音由該服務處理，可能會傳送給服務業者，依其隱私權政策辦理；App 不錄音、沒有麥克風權限，只收到轉換後的文字。點餐文字只留在畫面上，不會存檔，加入購物車或清除後即移除；品項備註會隨銷售紀錄保存。</li>
+<li>客人螢幕（選用，預設關閉）：開啟後，在收銀機的第二螢幕或您接上的螢幕顯示商品、金額、找零、取餐號、發票號碼，以及客人要核對的統一編號；不顯示載具號碼與買方名稱。</li>
+<li>分享與複製（選用）：只有您按下「分享」或「複製」時，App 才會把文字交給您選擇的 App 或放到剪貼簿，之後依該 App 的隱私權政策處理。內容包含宣傳文字（店名、優惠、商品與價格）、叫貨單（店名、日期、品名與數量），以及營業分析或營業日報的摘要（營業額、毛利、筆數、熱銷商品、退款提醒與收銀員等統計），不包含客人資料。點餐時按「貼上」才會讀取剪貼簿。</li>
+<li>匯出檔（選用）：在「申報彙總」匯出明細時，檔案存到您選擇的位置。內容包含發票與折讓號碼、金額、買方統一編號、商品與備註，不包含載具號碼。您若選擇雲端硬碟，檔案會由該服務保管。</li>
+<li>搬移檔與備份檔（選用）：在「備份與換機」建立時，App 會把全部資料與設定（包含發票、載具號碼、ezPay 金鑰與各項密碼設定）以您設定的檔案密碼加密，存到您選擇的位置。發布者不會收到檔案，也無法協助找回密碼。不再需要時請自行刪除。</li>
+<li>Google 試算表備份（選用，預設關閉）：只有您連結 Google 帳號後才會啟動。App 以加密連線，將發票、折讓、銷售紀錄、統計、結班報表、商品與商品組，寫入您自己 Google 雲端硬碟中的試算表。內容包含商店名稱、裝置代碼、買方統一編號、捐贈碼、收銀員名稱、您輸入的備註、支付交易編號與卡號末四碼；載具號碼會遮罩，金鑰與密碼不會傳出。App 會讀取您所選帳號的電子郵件地址，只存在裝置，用來顯示與確認備份到哪個帳號。App 只能存取自己建立的試算表，看不到其他檔案。您使用「從試算表匯入商品」時，App 會讀取這份試算表中兩個匯入分頁的商品與商品組，並在您確認後存入裝置。可隨時在 App 解除連結，已備份的試算表由您自行保留或刪除。發布者看不到這些資料，也不會用於廣告或訓練 AI。</li>
 </ul>
-<p>上述服務由各該業者依其隱私權政策處理資料。除此之外，App 不會將資料傳給其他人。</p>
+<p>上述服務由各該業者依其隱私權政策處理資料。除了上述情形，App 不會將資料傳給其他人。</p>
 <h2>權限用途</h2>
 <ul>
-<li>相機：掃描商品條碼與載具條碼，以及拍攝菜單或價目表供 AI 辨識。影像只在裝置上辨識，App 不會儲存或上傳。</li>
+<li>相機：掃描商品條碼與載具條碼，以及拍攝菜單、價目表或進貨單供裝置上的 AI 辨識。影像只在裝置上辨識，App 不會儲存或上傳。</li>
 <li>NFC：啟用悠遊卡／一卡通載具時，讀取卡片序號作為載具號碼。</li>
 <li>藍牙：連接藍牙印表機。</li>
+<li>通知（選用）：只有您開啟每天的營業日報通知時才會詢問。通知在裝置上產生，鎖定畫面不顯示金額；設有主管密碼時，通知也不顯示金額。</li>
 <li>網路：與 ezPay 連線、使用網路印表機，以及選用的 Google 試算表備份。</li>
-<li>開機後執行與前景服務：由系統排程元件使用，用來在連上網路後補傳尚未上傳的發票，以及執行您開啟的試算表備份。</li>
+<li>開機後執行與前景服務：由系統排程元件使用，用來在連上網路後補傳尚未上傳的發票，執行您開啟的試算表備份，以及每天的營業日報通知。</li>
 </ul>
 <p>選擇商店圖片或要辨識的照片時使用系統的檔案選擇器，App 只會讀取您選的那一張。</p>
 <h2>保存與安全</h2>
 <ul>
 <li>資料存在 App 的私有儲存空間，其他 App 無法直接讀取；包含金鑰的設定另以 Android Keystore 加密。</li>
-<li>除非您開啟 Google 試算表備份，App 不會將資料備份到雲端。資料也不會隨換機轉移，試算表無法用來還原 App。</li>
+<li>除非您開啟 Google 試算表備份，App 不會將資料備份到雲端。系統的換機功能不會轉移 App 資料，試算表也無法用來還原；要換手機或保留完整備份，請使用「備份與換機」。</li>
 <li>發票紀錄會保留到您清除 App 資料或移除 App 為止。移除前請先確認所有發票都已上傳，刪除後無法復原。</li>
 <li>示範模式只使用範例資料，並沿用您的印表機設定以便試印；結束或重新開啟 App 即清除。</li>
 </ul>
@@ -59,5 +70,5 @@
 <h2>政策變更與聯絡</h2>
 <p>內容如有變更，會更新本頁與生效日期。若有疑問，請寄信至 chenghsunlin1224@gmail.com。</p>
 <h2>English summary</h2>
-<p>AI e-invoice is a tool for merchants in Taiwan to issue electronic invoices. The publisher operates no server and receives no merchant or customer data. The app contains no ads, the publisher collects no analytics, and no data is sold. Data is stored on the device and is sent only to the merchant's own ezPay account over an encrypted connection, to the SoftPOS app on the same device for payment, and to the printer selected by the merchant. Full card numbers are never received. Camera images are processed on the device and are not stored or uploaded. The optional AI feature that turns a photo of a menu into products uses Google ML Kit on the device; only after the merchant agrees does ML Kit start, and it sends Google diagnostic and usage information (such as device model, app version, a per-installation identifier and processing time) but never the photo or the recognized text. The optional Google Sheets backup is off by default. Only after the merchant links a Google account does the app write invoices, sales, reports and products to a spreadsheet in the merchant's own Google Drive, using the drive.file permission, which limits access to files created by the app. It includes the store name, device code, buyer tax IDs, donation codes, cashier names, payment transaction IDs and the last four card digits; carrier numbers are masked, and keys and passwords are never sent. When the merchant chooses to import products, the app reads the two import tabs of that spreadsheet and saves the products on the device after confirmation. The account email address is kept on the device only. This data is not visible to the publisher and is not used for advertising or AI training. Uninstalling the app or clearing its data deletes everything stored on the device. Contact: chenghsunlin1224@gmail.com</p>
+<p>AI e-invoice is a tool for merchants in Taiwan to issue electronic invoices. The publisher operates no server and receives no merchant or customer data. The app contains no ads, the publisher collects no analytics, and no data is sold. Data is stored on the device and is sent only to the merchant's own ezPay account over an encrypted connection, to the SoftPOS app on the same device for payment, and to the printer selected by the merchant. Full card numbers are never received. Camera images are processed on the device and are not stored or uploaded. The optional AI features that read a photo of a menu or a supplier slip use Google ML Kit on the device; ML Kit starts only after the merchant agrees, and it sends Google diagnostic and usage information (such as device model, app version, a per-installation identifier and processing time) but never the photo or the recognized text. On supported phones, the merchant may also turn on Gemini Nano, which runs on the device through Android AICore to proofread menu photos, suggest product categories, suggest actions from sales highlights, and help interpret order text, sales questions and how-to questions. Its input is limited to menu photos and text, product and category names, highlights without amounts or quantities, and the order text or question the merchant submits (order text may include a customer name the merchant pasted; text containing phone numbers is never passed to the model); input and output stay on the device, while Google receives diagnostic and usage information about the component. Sales analysis is calculated on the device and leaves the app only when the merchant chooses to share or copy it. Promotional text, reorder lists and sales summaries can be shared with an app the merchant selects; they contain no customer data. Voice input is optional: the app opens the speech service on the device (usually Google), which handles the audio under its own privacy policy; the app has no microphone permission, does not record, and receives only the text. The optional Google Sheets backup is off by default. Only after the merchant links a Google account does the app write invoices, sales, reports and products to a spreadsheet in the merchant's own Google Drive, using the drive.file permission, which limits access to files created by the app. It includes the store name, device code, buyer tax IDs, donation codes, cashier names, notes the merchant enters, payment transaction IDs and the last four card digits; carrier numbers are masked, and keys and passwords are never sent. When the merchant chooses to import products, the app reads the two import tabs of that spreadsheet and saves the products on the device after confirmation. The account email address is kept on the device only. This data is not visible to the publisher and is not used for advertising or AI training. If the merchant creates a transfer or backup file, all data and settings are encrypted with a password chosen by the merchant and saved to the location the merchant selects; the publisher never receives the file and cannot recover the password. Uninstalling the app or clearing its data deletes everything stored on the device. Contact: chenghsunlin1224@gmail.com</p>
 </body></html>
